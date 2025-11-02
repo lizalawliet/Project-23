@@ -1,0 +1,58 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.35325.158
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{E24C65DC-7377-472B-9ABA-BC803B73C61A}") = "SDA Project", "SDA Project\", "{571B694E-FC85-4E8E-B607-D8CF58613DEC}"
+	ProjectSection(WebsiteProperties) = preProject
+		TargetFrameworkMoniker = ".NETFramework,Version%3Dv4.7.2"
+		ProjectReferences = "{2308d03a-3b14-4b82-a2a1-d5f2b2bcfb82}|BLL_Register.dll;{33D14453-1A77-4F58-9345-27C5D97B7132}|DAL_Register.dll;"
+		Debug.AspNetCompiler.VirtualPath = "/localhost_49951"
+		Debug.AspNetCompiler.PhysicalPath = "SDA Project\"
+		Debug.AspNetCompiler.TargetPath = "PrecompiledWeb\localhost_49951\"
+		Debug.AspNetCompiler.Updateable = "true"
+		Debug.AspNetCompiler.ForceOverwrite = "true"
+		Debug.AspNetCompiler.FixedNames = "false"
+		Debug.AspNetCompiler.Debug = "True"
+		Release.AspNetCompiler.VirtualPath = "/localhost_49951"
+		Release.AspNetCompiler.PhysicalPath = "SDA Project\"
+		Release.AspNetCompiler.TargetPath = "PrecompiledWeb\localhost_49951\"
+		Release.AspNetCompiler.Updateable = "true"
+		Release.AspNetCompiler.ForceOverwrite = "true"
+		Release.AspNetCompiler.FixedNames = "false"
+		Release.AspNetCompiler.Debug = "False"
+		VWDPort = "49951"
+		SlnRelativePath = "SDA Project\"
+		DefaultWebSiteLanguage = "Visual C#"
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BLL_Register", "BLL_Register\BLL_Register.csproj", "{2308D03A-3B14-4B82-A2A1-D5F2B2BCFB82}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DAL_Register", "DAL_Register\DAL_Register.csproj", "{33D14453-1A77-4F58-9345-27C5D97B7132}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{571B694E-FC85-4E8E-B607-D8CF58613DEC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{571B694E-FC85-4E8E-B607-D8CF58613DEC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{571B694E-FC85-4E8E-B607-D8CF58613DEC}.Release|Any CPU.ActiveCfg = Debug|Any CPU
+		{571B694E-FC85-4E8E-B607-D8CF58613DEC}.Release|Any CPU.Build.0 = Debug|Any CPU
+		{2308D03A-3B14-4B82-A2A1-D5F2B2BCFB82}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2308D03A-3B14-4B82-A2A1-D5F2B2BCFB82}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2308D03A-3B14-4B82-A2A1-D5F2B2BCFB82}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2308D03A-3B14-4B82-A2A1-D5F2B2BCFB82}.Release|Any CPU.Build.0 = Release|Any CPU
+		{33D14453-1A77-4F58-9345-27C5D97B7132}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{33D14453-1A77-4F58-9345-27C5D97B7132}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{33D14453-1A77-4F58-9345-27C5D97B7132}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{33D14453-1A77-4F58-9345-27C5D97B7132}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {725373A6-8729-40DC-AA34-650EF9522A2E}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,6 @@
+C:\Users\User\source\repos\SDA Project\DAL_Register\bin\Debug\DAL_Register.dll
+C:\Users\User\source\repos\SDA Project\DAL_Register\bin\Debug\DAL_Register.pdb
+C:\Users\User\source\repos\SDA Project\DAL_Register\obj\Debug\DAL_Register.csproj.AssemblyReference.cache
+C:\Users\User\source\repos\SDA Project\DAL_Register\obj\Debug\DAL_Register.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\SDA Project\DAL_Register\obj\Debug\DAL_Register.dll
+C:\Users\User\source\repos\SDA Project\DAL_Register\obj\Debug\DAL_Register.pdb

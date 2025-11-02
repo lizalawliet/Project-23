@@ -1,0 +1,9 @@
+C:\Users\User\source\repos\SDA Project\BLL_Register\bin\Debug\BLL_Register.dll
+C:\Users\User\source\repos\SDA Project\BLL_Register\bin\Debug\BLL_Register.pdb
+C:\Users\User\source\repos\SDA Project\BLL_Register\bin\Debug\DAL_Register.dll
+C:\Users\User\source\repos\SDA Project\BLL_Register\bin\Debug\DAL_Register.pdb
+C:\Users\User\source\repos\SDA Project\BLL_Register\obj\Debug\BLL_Register.csproj.AssemblyReference.cache
+C:\Users\User\source\repos\SDA Project\BLL_Register\obj\Debug\BLL_Register.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\SDA Project\BLL_Register\obj\Debug\BLL_Register.csproj.CopyComplete
+C:\Users\User\source\repos\SDA Project\BLL_Register\obj\Debug\BLL_Register.dll
+C:\Users\User\source\repos\SDA Project\BLL_Register\obj\Debug\BLL_Register.pdb
